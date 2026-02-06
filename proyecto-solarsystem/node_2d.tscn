@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cdjih81lix33d"]
+
+[ext_resource type="Texture2D" uid="uid://sfny14u0yvro" path="res://icon.svg" id="1_0e48y"]
+[ext_resource type="Script" uid="uid://c6jj6kdaox8gh" path="res://planeta.gd" id="2_epypp"]
+
+[node name="Node2D" type="Node2D" unique_id=476811453]
+
+[node name="Planeta" type="Sprite2D" parent="." unique_id=537226606]
+position = Vector2(599, 330)
+texture = ExtResource("1_0e48y")
+script = ExtResource("2_epypp")

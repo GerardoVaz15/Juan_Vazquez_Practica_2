@@ -1,0 +1,9 @@
+Muchos entramos a estas carreras con la esperanza de aprender a hacer videojuegos, sin embargo, mas tarde que temprano te das cuenta que la carrera no va de eso y se pierde de vista o se olvida ese sueño. Ahora todos en esta clase estamos un paso mas cerca de esa meta
+¿Qué diferencia observas entre un nodo y una escena
+Una escena es el conjunto de los nodos conectados entre ellos mientras un nodo es un objeto que tiene funcionamientos y propiedades
+¿Por qué es importante la jerarquía de nodos (qué hijo depende de qué padre)
+Porque es importante mantener un orden y este orden depende de que tan importante es un nodo con respecto a otros
+¿Cómo se relaciona el Inspector con el Viewport
+El inspector es la parte lógica de lo que se ve en el viewport. Uno necesita de el otro sino solo tendríamos imágenes estáticas 
+¿Qué ventajas tiene crear escenas reutilizables (como el planeta)
+Puedes reciclarlo completamente. Es el mismo objetivo que hacer una clase en programación orientada a objetos 

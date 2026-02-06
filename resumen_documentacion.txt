@@ -1,0 +1,40 @@
+Resumen documentacion
+
+Nodos
+
+Los nodos son las entidades mediante las cuales se construye el juego cada uno tiene propiedades y funciones editables. El conjunto
+de todos estos forman un árbol dado a que cada uno puede tener otros nodos hijos 
+
+Escenas 
+Cuando los nodos están organizados en un árbol se le llama escena. Esta escena nos permite estructurar el código del juego. Godot es esencialmente un editor de escenas
+
+Crear instancias
+
+Puedes crear tantas escenas te permita tu PC con la extensión .tscn
+La documentación recomienda no hacer patrones de diseño tradicionales. En su lugar recomienda pensarlo desde cómo lo va  a ver el jugador. Una vez con esto pensado se recomienda crear un diagrama y crear una escena por cada elemento de el juego
+
+Lenguaje de scripting
+
+Godot permite hacer scripts en su propio lenguaje, c#, c++ y c. Se pueden combinar los lenguajes 
+Se recomienda usar el lenguaje de el motor (GDScript) y usar los demás si se va a usar fuera de él editor original
+
+GDScript
+
+Es un lenguaje orientado a objetos hecho para godot. En su sintaxis es muy similar a python optimizada especialmente para godot, es el recomendable para iniciar y es muy eficiente en tiempo y memoria
+
+Creación de script 
+
+Primero tienes que crear una escena, elegir si va a ser 2D o 3D. Crear un nodo nuevo y en un hijo de éste (generalmente en un sprite) haces click derecho y seleccionas añadir script 
+Puedes elegir si usar una plantilla o usar uno vacío. Independiente mente la primera linea tiene que ser “extends <tipo de nodo>” ya que en godot cada archivo es una clase y la palabra clave extends define que el script hereda todas las propiedades de el tipo de nodo
+
+Escuchando entrada de el jugador
+
+De los aspectos más importantes es saber que inputs da el jugador. Para esto tenemos dos herramientas, _process() y _unhanled _input()
+
+El singleton Input permite reaccionar a los inputs de el jugador 
+
+Usar señales
+
+Cualquier nodo en godot emite señales cuando le sucede algo específico. Otros nodos pueden conectarse a esas señales y reaccionar a eventos seleccionados 
+
+Con las señales puedes reaccionar a un nodo que entra o sale del juego, a una colisión o a un personaje que entra o sale de un área
